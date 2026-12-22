@@ -3,7 +3,7 @@
 
 ## 💫 About Me:
 🔭 I’m currently working as a Software Engineer at DPK System<br>
-🌱 I’m currently improving my mobile development and cybersecurity skills<br>
+🌱 I’m currently improving my full stack and cybersecurity skills<br>
 💬 Ask me about photography and videography<br>
 ⚡ Fun fact: I spend a lot of time gaming
 
