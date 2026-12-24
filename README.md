@@ -1,6 +1,6 @@
 <h1 align="center">Hello World, I'm Jakub Batycki 👋</h1>
 
-<h3 align="center">I build software. I also learn how to break it, and how to defend it.</h3>
+<h3 align="center">I build software. I also learn how to break it and how to defend it.</h3>
 
 🔭 Software Engineer at **DPK System** in Kraków<br>
 🎓 Cybersecurity student, on the purple team side of things<br>
@@ -12,7 +12,7 @@
 ### 🛡️ [BastionDesk](https://github.com/MrDeex1k/BastionDesk)
 
 An NIS2-compliant incident management system. Employees report an incident, local AI helps
-classify it, and analysts work the case with Wazuh alerts and YARA scans at hand.
+classify it and analysts work the case with Wazuh alerts and YARA scans at hand.
 
 ### ✨ Also in the works
 
@@ -36,7 +36,7 @@ classify it, and analysts work the case with Wazuh alerts and YARA scans at hand
   </tr>
 </table>
 
-📱 I make mobile apps too: [Moje Zegarki](https://github.com/MrDeex1k/MojeZegarki) keeps track of a watch collection on iPhone,
+📱 I make mobile apps too: [Moje Zegarki](https://github.com/MrDeex1k/MojeZegarki) keeps track of a watch collection on iPhone
 and [Moje Auto](https://github.com/MrDeex1k/MojSamochod) keeps a car's history on iOS and Android.
 
 ## 🧰 What I use
@@ -49,6 +49,7 @@ and [Moje Auto](https://github.com/MrDeex1k/MojSamochod) keeps a car's history o
 ![Swift](https://img.shields.io/badge/Swift-6E40C9?style=for-the-badge&logo=swift&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-6E40C9?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-6E40C9?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-6E40C9?style=for-the-badge)
 
 **Web and mobile**<br>
 ![React](https://img.shields.io/badge/React-6E40C9?style=for-the-badge&logo=react&logoColor=white)
